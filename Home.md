@@ -1,13 +1,13 @@
 This is just where all of the basic blobs and perimeters are. More complicated lines are in other directories.
 
-Basic Damage
-Knight:
-Archer:
-Builder:
-Max Health
-Knight:
-Archer:
-Builder:
+**Basic Damage**
+_Knight:_
+_Archer:_
+_Builder:_
+**Max Health**
+_Knight:_
+_Archer:_
+_Builder:_
 
 
 STATE: INCOMPLETE
